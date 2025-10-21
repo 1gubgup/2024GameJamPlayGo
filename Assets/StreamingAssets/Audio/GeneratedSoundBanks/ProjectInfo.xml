@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="2024CiGA WwiseSession" GUID="{401ED77A-C41D-4249-8D17-F09FB6C5310E}" Generator="2023.1.5.8522"/>
+	<CacheRoot>../../../../../../../../MyWwise/2024CiGA WwiseSession/2024CiGA WwiseSession/.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Windows" GUID="{8F238AD2-6099-4248-BE41-22833D911806}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="../../../../../../../../MyWwise/2024CiGA WwiseSession/2024CiGA WwiseSession/GeneratedSoundBanks/Windows"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{CF435EA0-FEFA-43B9-973C-E5BD82C8DBBF}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{41AB0E76-64C5-DD8D-51FC-119969291F7E}</FileHash>
+</ProjectInfo>
